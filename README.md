@@ -1,1 +1,1 @@
-python prioject 
+python project 
